@@ -12,18 +12,17 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
-- 🔭 Currently building: **[ESS Platform](https://github.com/Jason-Omondi/nexus-microservies)**  
-- ⚙️ Focus: **Backend Systems, APIs, Mobile Applications**  
-- 🌱 Stack: **Flutter, Go, ASP.NET Core, Kotlin (Jetpack Compose)**  
-- 📝 Writing on: **https://dev.to/jasonomondi**  
-- 💬 Ask me about: **Flutter, Go, ASP.NET Core, Kotlin, System Design**  
-- 📂 Projects here reflect real-world engineering  
+-  Currently building: **[ESS Platform](https://github.com/Jason-Omondi/nexus-microservies)**  
+-  Focus: **Backend Systems, APIs, Mobile Applications**  
+-  Stack: **Flutter, Go, ASP.NET Core, Kotlin (Jetpack Compose)**  
+-  Writing on: **https://dev.to/jasonomondi**  
+-  Ask me about: **Flutter, Go, ASP.NET Core, Kotlin, System Design**   
 
 ---
 
-### 🌐 Connect with Me
+### Connect with Me
 
 <p align="center">
   <a href="https://dev.to/jasonomondi">
@@ -39,7 +38,7 @@
 
 ---
 
-### 🛠️ Languages & Tools
+### Languages & Tools
 
 <p align="center" style="white-space: nowrap; overflow-x: auto;">
 
