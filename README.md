@@ -79,8 +79,8 @@ I build systems end to end, and I like being able to prove they work.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jason-Omondi/Jason-Omondi/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Jason-Omondi/Jason-Omondi/output/github-snake.svg" alt="Contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jason-Omondi/Jason-Omondi/output/github-snake-3d-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Jason-Omondi/Jason-Omondi/output/github-snake-3d.svg" alt="3D contribution snake eating my contribution graph" />
   </picture>
 </p>
 
