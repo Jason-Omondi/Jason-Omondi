@@ -29,7 +29,7 @@ I build systems end to end, and I like being able to prove they work.
 - 🌙 **By night:** hardware. PCBs generated from Python in KiCad, firmware in C, enclosures in build123d, and 3D viewers so you can see the device before it exists.
 - 📏 **How I work:** every claim gets a number, and every number gets a script that reproduces it. Decisions are recorded as ADRs.
 - 🔭 **Now building:** connected devices and the backends behind them.
-- 💬 **Ask me about:** event streaming, Go, ASP.NET Core, Flutter, API integrations, KiCad.
+- 💬 **Ask me about:** Distributed systems, event streaming, Go, ASP.NET Core, Flutter, API integrations, KiCad.
 
 ---
 
